@@ -17,7 +17,8 @@
     "menu:convert": "tsx scripts/menu/convert-cli.ts",
     "menu:check": "tsx scripts/menu/check-cli.ts",
     "kitchen-skills:recipes": "tsx scripts/kitchen-skills/extract-cli.ts",
-    "kitchen-day:recipes": "npm run kitchen-skills:recipes"
+    "kitchen-day:recipes": "npm run kitchen-skills:recipes",
+    "poweresta:offline-convert": "tsx scripts/poweresta/offlineConvert-cli.ts"
   },
   "dependencies": {
     "date-fns": "^4.4.0",

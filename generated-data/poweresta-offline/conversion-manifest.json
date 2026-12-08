@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-08T14:02:03.741Z",
+  "provenance": "documentation-derived-fixture",
+  "note": "Offline inspection artefacts only. Not used by Student Lunch, Kitchen Forecast, Service Closeout, or Kitchen Skills runtime. Not verified live PoweResta responses.",
+  "inputs": [
+    "fixtures/dated-menu.json",
+    "fixtures/recipe-detail.json",
+    "fixtures/unit-of-measurement.json"
+  ],
+  "outputs": [
+    "menu-conversion.json",
+    "recipe-conversion.json"
+  ],
+  "appSampleDataUnchanged": true,
+  "runtimePathStill": "src/data/generated/"
+}

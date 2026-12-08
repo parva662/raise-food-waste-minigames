@@ -17,4 +17,18 @@ export {
   buildRecipeDetailUrl,
   buildRecipeListUrl,
 } from './urls.ts';
+export {
+  assertRaiseDailyMenuShape,
+  convertDatedMenuOffline,
+  convertRecipeDetailOffline,
+  readFixtureNote,
+  OFFLINE_PROVENANCE,
+} from './offlineConvert.ts';
 export type * from './types.ts';
+export type {
+  OfflineGap,
+  OfflineGapCode,
+  OfflineMenuConversionResult,
+  OfflineMenuSlotAssignment,
+  OfflineRecipeConversionResult,
+} from './offlineConvert.ts';
