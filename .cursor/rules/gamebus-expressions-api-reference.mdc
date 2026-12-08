@@ -1,0 +1,21 @@
+---
+description: Consult GameBus expressions/Core API working reference before scoring or Core API work; do not override contracts
+alwaysApply: false
+globs:
+  - docs/contracts/GAMEBUS.md
+  - docs/contracts/**/*GAMEBUS*
+  - docs/product/kitchen-skills-challenge/**/*
+  - docs/integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md
+  - src/platform/gamebus/**/*
+  - src/products/kitchen-skills-challenge/gamebus/**/*
+  - src/products/kitchen-skills-challenge/domain/assessment/**/*
+---
+
+When working on GameBus **scoring expressions**, **skill/task outcomes**, **Core API activity create/merge**, or related food-waste quality scoring design:
+
+1. Read [`docs/integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md`](../../docs/integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md) as a searchable working reference (source dated **08 Dec 2026**).
+2. Treat it as **supplementary**. Existing RAISE GameBus contracts under `docs/contracts/` (especially `GAMEBUS.md` and product-specific contracts) remain authoritative. **Flag conflicts**; do not silently change schemas, iframe messaging, or approved scoring.
+3. Remember: `foodWasteQualityAssessment` and the **10-point award** examples are **illustrative only** — not configured templates or approved RAISE scoring rules.
+4. Documented activity **merge** behaviour (including the ~15-minute window) does **not** establish the cause of earlier persistence bugs and is **not** a verified correction/deletion sync strategy.
+5. Before implementing anything from that reference, verify the linked official GameBus Next documentation and compatibility with the **deployed** GameBus version.
+6. Keep this reference separate from PoweResta menu/recipe offline preparation unless a dedicated task explicitly joins them.

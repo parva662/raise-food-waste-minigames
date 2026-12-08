@@ -29,6 +29,9 @@ Keep these three layers distinct when reading or editing this file:
 | Custom menu items | https://docs.next.gamebus.eu/integrations/custom-embeds/custom-menu-items | Compact side-menu iframe: `IFRAME_READY` (+ pixel `height`), `INPUT_COLLECTIONS`, optional `NAVIGATE` / `ACTIVITY` / `SILENT_ACTIVITY`. |
 | Core API | https://docs.next.gamebus.eu/core-api | REST API reference (including participant activity endpoints used after validated iframe posts). |
 | GameBus Stories | https://docs.next.gamebus.eu/integrations/gamebus-stories | Interactive story tasks (video parts, announcements, quizzes, branching). Embeddable player; completion can surface via `postMessage` to a parent. Can be used as a user-triggered embedded Task. |
+| Expression language | https://docs.next.gamebus.eu/explanations-core-concepts/campaign-content/explanations-expression-language | Task/skill/milestone expressions (`$.`, operators, built-ins). |
+
+**See also (working reference, not contract SoT):** [`../integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md`](../integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md) — searchable archive of a RAISE-prepared GameBus Next handoff (expressions + Core API create/merge notes, dated 08 Dec 2026). Illustrative scoring examples only; flag conflicts with this index and product contracts rather than silently overriding them. Verify official linked docs and the deployed GameBus version before implementation.
 
 ## How GameBus talks to this iframe
 
