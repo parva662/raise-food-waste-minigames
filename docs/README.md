@@ -133,7 +133,7 @@ Correct facts for lookup: schemas, slugs, hashes, coverage, UI tokens, external 
 | [`contracts/KITCHEN_FORECAST_GAMEBUS.md`](contracts/KITCHEN_FORECAST_GAMEBUS.md) | `chefForecast` |
 | [`contracts/SERVICE_CLOSEOUT_GAMEBUS.md`](contracts/SERVICE_CLOSEOUT_GAMEBUS.md) | `wasteMeasurement` |
 | [`product/UI_STANDARD.md`](product/UI_STANDARD.md) | Shared visual language, density, form, layout rules |
-| [`integrations/`](integrations/) | External provider contracts (PoweResta API docs registered for future menu integration; access currently disabled) |
+| [`integrations/`](integrations/) | External provider contracts (PoweResta API docs registered for future menu integration; access currently disabled) plus GameBus expressions/Core API working reference |
 | [`../features/`](../features/) | Approved Gherkin acceptance specs |
 | [`testing/`](testing/) | Vitest ↔ Gherkin coverage maps |
 | [`../.github/workflows/test.yml`](../.github/workflows/test.yml) | CI test policy |
@@ -163,6 +163,7 @@ Understanding-oriented context: why the product and architecture look this way.
 | [`product/KITCHEN_RESULTS.md`](product/KITCHEN_RESULTS.md) | Staff + management results |
 | [`product/WASTE_CHALLENGES.md`](product/WASTE_CHALLENGES.md) | Practical kitchen family overview |
 | [`product/RAISE_BARLAUREA_MASTER_PLAN.md`](product/RAISE_BARLAUREA_MASTER_PLAN.md) | Study / system **explanation only** — not product SoT |
+| [`integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md`](integrations/GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md) | Working reference: GameBus Next expressions + Core API create/merge notes (illustrative scoring; not contract SoT) |
 | [`integrations/POWERESTA_MENU_INTEGRATION.md`](integrations/POWERESTA_MENU_INTEGRATION.md) | Sample Excel menus vs future PoweResta menu source |
 | [`testing/README.md`](testing/README.md) | Testing strategy notes |
 
