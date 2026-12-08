@@ -1,0 +1,102 @@
+{
+  "provenance": "documentation-derived-fixture",
+  "fixtureNote": "Documentation-derived recipe detail shape — not a verified live response. Loss field units unconfirmed.",
+  "source": {
+    "recipeId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "siteId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "code": "DOC-RECIPE-001",
+    "recipeName": "Documentation example recipe",
+    "sizePortion": 10,
+    "numberPortion": 10,
+    "sizeBatch": 100,
+    "numberBatch": 1,
+    "lossCooking": 0,
+    "lossServing": 0
+  },
+  "ingredients": [
+    {
+      "sourceRowId": "row-1",
+      "itemId": "item-1",
+      "ingredientName": "Example ingredient",
+      "provisionalIngredientId": "example-ingredient",
+      "quantityRaw": "1000",
+      "quantityUnitOfMeasurementId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "quantityUnitCode": "g",
+      "quantityUnitResolved": true,
+      "lossPreparationRaw": "0",
+      "preparationMethodText": "Example preparation method",
+      "targetWeightGrams": null,
+      "referenceWastePercent": null
+    }
+  ],
+  "kitchenSkillsRecipeDraft": null,
+  "gaps": [
+    {
+      "code": "missing_expected_final_weight_grams",
+      "field": "expectedFinalWeightGrams",
+      "detail": "Kitchen Skills requires expectedFinalWeightGrams; PoweResta sizePortion*/sizeTotal* units are unverified — not converted.",
+      "requiredBy": [
+        "Portion Precision"
+      ]
+    },
+    {
+      "code": "portion_size_units_unknown",
+      "field": "sizePortion / sizeBatch / numberPortion",
+      "detail": "Batch/portion numeric fields exist in docs but units are not established.",
+      "requiredBy": [
+        "Portion Precision"
+      ]
+    },
+    {
+      "code": "loss_cooking_units_unknown",
+      "field": "lossCooking",
+      "detail": "lossCooking is documented as a number; percent vs mass semantics are unconfirmed.",
+      "requiredBy": [
+        "Portion Precision",
+        "Trim Smart"
+      ]
+    },
+    {
+      "code": "loss_serving_units_unknown",
+      "field": "lossServing",
+      "detail": "lossServing is documented as a number; percent vs mass semantics are unconfirmed.",
+      "requiredBy": [
+        "Portion Precision"
+      ]
+    },
+    {
+      "code": "missing_target_weight_grams",
+      "field": "ingredients[0].targetWeightGrams",
+      "detail": "Cannot set targetWeightGrams without confirmed mass conversion of quantity + UoM.",
+      "requiredBy": [
+        "Portion Precision"
+      ]
+    },
+    {
+      "code": "missing_reference_waste_percent",
+      "field": "ingredients[0].referenceWastePercent",
+      "detail": "JAMIX Hävikki-style referenceWastePercent is not documented on PoweResta rows; lossPreparation units unknown.",
+      "requiredBy": [
+        "Trim Smart"
+      ]
+    },
+    {
+      "code": "loss_preparation_units_unknown",
+      "field": "rows[0].lossPreparation",
+      "detail": "lossPreparation is a string in docs; do not treat as Trim reference % or grams.",
+      "requiredBy": [
+        "Trim Smart"
+      ]
+    },
+    {
+      "code": "missing_preparation_technique_enum",
+      "field": "rows[0].translated[].method",
+      "detail": "Preparation method text may exist, but RAISE Trim techniques are a fixed enum — no documented mapping.",
+      "requiredBy": [
+        "Trim Smart",
+        "Rescue & Reuse"
+      ]
+    }
+  ],
+  "compatibleWithKitchenSkillsConsumers": false
+}

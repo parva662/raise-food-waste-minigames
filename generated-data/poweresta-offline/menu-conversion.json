@@ -1,0 +1,171 @@
+{
+  "provenance": "documentation-derived-fixture",
+  "fixtureNote": "Documentation-derived dated menu shape — not a verified live response. No recipeId on rows (per docs).",
+  "source": {
+    "menuId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "siteId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "date": "2026-11-03",
+    "version": 1
+  },
+  "dishes": [
+    {
+      "sourceMealOptionIndex": 0,
+      "sourceRowIndex": 0,
+      "mealOptionName": "Example meal option",
+      "name": "Example dish A",
+      "language": "en",
+      "dietaryTags": [
+        "Lactose-free",
+        "L"
+      ],
+      "allergens": [
+        "Milk"
+      ],
+      "ingredientsText": "Example ingredients text",
+      "provisionalItemId": "example-dish-a",
+      "recipeId": null,
+      "raiseCategory": null,
+      "forecastQuantity": null,
+      "unit": null,
+      "image": null
+    },
+    {
+      "sourceMealOptionIndex": 0,
+      "sourceRowIndex": 1,
+      "mealOptionName": "Example meal option",
+      "name": "Example dish B",
+      "language": "en",
+      "dietaryTags": [
+        "Vegetarian",
+        "Veg"
+      ],
+      "allergens": [],
+      "ingredientsText": "Example vegetarian ingredients",
+      "provisionalItemId": "example-dish-b",
+      "recipeId": null,
+      "raiseCategory": null,
+      "forecastQuantity": null,
+      "unit": null,
+      "image": null
+    }
+  ],
+  "raiseDailyMenuDraft": null,
+  "raiseCatalogueDraft": [],
+  "gaps": [
+    {
+      "code": "missing_raise_category",
+      "field": "dishes[0].raiseCategory",
+      "detail": "PoweResta dated menu docs do not identify classic/vegetarian/soup/dessert. Category left unmapped.",
+      "requiredBy": [
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_recipe_id_on_menu_row",
+      "field": "dishes[0].recipeId",
+      "detail": "Published dated menu row example has no recipeId/code join key.",
+      "requiredBy": [
+        "Kitchen Skills (if menu-linked)",
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_forecast_quantity",
+      "field": "dishes[0].forecastQuantity",
+      "detail": "Forecast / default production quantity is not present on dated menu rows.",
+      "requiredBy": [
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_menu_unit",
+      "field": "dishes[0].unit",
+      "detail": "RAISE catalogue unit (pieces/cups/…) is not present on dated menu rows.",
+      "requiredBy": [
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_menu_image",
+      "field": "dishes[0].image",
+      "detail": "No dish image URL appears on the documented dated-menu row example.",
+      "requiredBy": [
+        "Student Lunch (display)"
+      ]
+    },
+    {
+      "code": "missing_raise_category",
+      "field": "dishes[1].raiseCategory",
+      "detail": "PoweResta dated menu docs do not identify classic/vegetarian/soup/dessert. Category left unmapped.",
+      "requiredBy": [
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_recipe_id_on_menu_row",
+      "field": "dishes[1].recipeId",
+      "detail": "Published dated menu row example has no recipeId/code join key.",
+      "requiredBy": [
+        "Kitchen Skills (if menu-linked)",
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_forecast_quantity",
+      "field": "dishes[1].forecastQuantity",
+      "detail": "Forecast / default production quantity is not present on dated menu rows.",
+      "requiredBy": [
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_menu_unit",
+      "field": "dishes[1].unit",
+      "detail": "RAISE catalogue unit (pieces/cups/…) is not present on dated menu rows.",
+      "requiredBy": [
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "missing_menu_image",
+      "field": "dishes[1].image",
+      "detail": "No dish image URL appears on the documented dated-menu row example.",
+      "requiredBy": [
+        "Student Lunch (display)"
+      ]
+    },
+    {
+      "code": "incomplete_raise_slots",
+      "field": "raiseDailyMenuDraft.slots",
+      "detail": "Cannot build a four-slot RAISE daily menu from documentation alone without an explicit offline slot overlay.",
+      "requiredBy": [
+        "Student Lunch",
+        "Kitchen Forecast",
+        "Service Closeout"
+      ]
+    },
+    {
+      "code": "menu_to_recipe_join_unavailable",
+      "field": "recipeId",
+      "detail": "No documented menu-row → /recipe/{id} join; treat menu and recipe APIs as separate.",
+      "requiredBy": [
+        "Kitchen Skills"
+      ]
+    }
+  ],
+  "compatibleWithRaiseMenuConsumers": false
+}
