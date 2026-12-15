@@ -4,9 +4,22 @@
 
 | Path | Notes |
 |------|--------|
+| [`gamebus-v4/`](gamebus-v4/) | **GameBus v4** architecture, FEEL expressions, Core API, campaign YAML/ZIP workflow, compatibility audit — active campaign `foodtracker2.gamebus.eu` |
 | [`POWERESTA_PUBLIC_API_REFERENCE.md`](POWERESTA_PUBLIC_API_REFERENCE.md) | Canonical PoweResta public API reference (registered for future menu integration) |
 | [`POWERESTA_PUBLIC_API_SOURCE_CAPTURE_2026-11-02.md`](POWERESTA_PUBLIC_API_SOURCE_CAPTURE_2026-11-02.md) | Source-capture notes for that reference (2026-11-02) |
 | [`POWERESTA_MENU_INTEGRATION.md`](POWERESTA_MENU_INTEGRATION.md) | How sample menus relate to a future PoweResta-backed menu source |
+
+## Status — GameBus v4
+
+- Active campaign: `https://foodtracker2.gamebus.eu/` (historical: `foodtracker.gamebus.eu`).
+- API base: `https://foodtracker2.gamebus.eu/api`.
+- Keep separate from PoweResta offline/menu work.
+- Campaign baseline export under `config/gamebus-v4/baseline/` is a **missing prerequisite** until an admin export is added.
+
+## Status — Historical GameBus Next expressions handoff
+
+- Branch `docs/gamebus-expressions-core-api-reference` archived a Next-era expressions/API note (`avg` / `isNumeric` / ZEN-style). **Not** authoritative for v4 FEEL.
+- Use [`gamebus-v4/EXPRESSIONS_REFERENCE.md`](gamebus-v4/EXPRESSIONS_REFERENCE.md) instead.
 
 ## Status — PoweResta
 

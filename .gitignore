@@ -26,6 +26,13 @@ dist-ssr
 # Local external protocol reference (not part of this repo)
 reference/gamebus-minigame-demo-main/
 
+# GameBus v4 campaign packages (large binaries / secrets)
+config/gamebus-v4/releases/*.zip
+config/gamebus-v4/**/secrets/
+config/gamebus-v4/**/*secret*
+config/gamebus-v4/**/*api-key*
+config/gamebus-v4/**/.env*
+
 # Test / coverage artifacts
 coverage/
 playwright-report/
