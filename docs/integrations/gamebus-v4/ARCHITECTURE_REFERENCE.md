@@ -1,7 +1,8 @@
 # GameBus v4 architecture reference (RAISE-focused)
 
 **Documentation role:** Reference — focused findings, not a mirror of upstream docs.  
-**Upstream inspected:** `eu.gamebus.core-main` package `4.1.0` (downloaded snapshot, no Git commit).  
+**Upstream reference:** `C:\Users\20184558\eu.gamebus.core-upstream` (Git clone of Louar/eu.gamebus.core).  
+**Historical note:** 2026-12-15 findings were recorded against the then-local `eu.gamebus.core-main` package `4.1.0` snapshot. That snapshot is no longer retained.  
 **Official docs:** https://docs.v4.gamebus.eu/  
 **Active campaign:** `https://foodtracker2.gamebus.eu/`  
 **Recorded:** 2026-12-15.

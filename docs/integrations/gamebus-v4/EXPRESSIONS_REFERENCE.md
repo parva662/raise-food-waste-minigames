@@ -2,7 +2,8 @@
 
 **Documentation role:** Reference — v4 expression language as implemented in Core.  
 **Status:** Verified against upstream source; official v4 expression-language page path from Next returned **404** (2026-12-15).  
-**Upstream:** `eu.gamebus.core-main` `4.1.0` — `src/lib/db/schemas/0-feel.ts` (`feelin` evaluator).  
+**Upstream reference:** `C:\Users\20184558\eu.gamebus.core-upstream` — `src/lib/db/schemas/0-feel.ts` (`feelin` evaluator).  
+**Historical note:** 2026-12-15 verification used the then-local `eu.gamebus.core-main` `4.1.0` snapshot. That snapshot is no longer retained.  
 **Historical (not v4 SoT):** branch `docs/gamebus-expressions-core-api-reference` → `GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md` (GameBus **Next** / GoRules ZEN handoff, 08 Dec 2026).
 
 ## Version separation (critical)

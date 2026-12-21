@@ -27,7 +27,7 @@ Do not invent a replacement from upstream demos (`eu.gamebus.core` `_DEMOS/…`)
 
 ## Rules
 
-1. Never modify upstream `eu.gamebus.core-main`.  
+1. Never modify upstream `eu.gamebus.core-upstream`. Refresh that clone only with `git fetch` and `git pull`.  
 2. Never commit API secrets, login codes, or personal participant data.  
 3. Never upload a ZIP to production without explicit approval.  
 4. Do not change RAISE game code from configuration work alone.  

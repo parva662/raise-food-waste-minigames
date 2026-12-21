@@ -27,7 +27,7 @@ The 2026-12-16 failure was: embed-capable `POST /api/me/activities` with `actors
 
 | Source | Identity | Limit |
 |--------|----------|-------|
-| Previous local snapshot | `C:\Users\20184558\eu.gamebus.core-main`, package `4.1.0`, files dated 2026-12-15, **no `.git`**. Preserved. Nested API route folders on this Windows machine are incomplete (`MAX_PATH`); comparison used present files plus generated OpenAPI. | Snapshot, not a Git checkout |
+| Previous local snapshot | `eu.gamebus.core-main`, package `4.1.0`, files dated 2026-12-15, **no `.git`**. Nested API route folders on this Windows machine were incomplete (`MAX_PATH`); comparison used present files plus generated OpenAPI. Snapshot tree later retired; findings retained here. | Historical snapshot, not a Git checkout |
 | Latest upstream `main` | Cloned to sibling `C:\Users\20184558\eu.gamebus.core-upstream` from `https://github.com/Louar/eu.gamebus.core`. HEAD `3797ff07310721e2d2510ecf8edd6116ae439825` (2026-12-20, Louar / `raoulnuijten@live.nl`). Two long outcome-route files did not check out on Windows. | Private GitHub HTML is 404 without credentials; `git clone` succeeded |
 | Reference campaign | `foodtracker.zip` extracted to `%TEMP%\gb-core-compare\` | Demo / migration package, not a live export |
 | 2026-12-16 baseline YAML | local `config/gamebus-v4/baseline/configuration.yaml` | Recorded baseline; not re-exported this turn; not necessarily current live YAML |
@@ -73,7 +73,7 @@ Changed files:
 
 OpenAPI first contains the new trainer wording in `d898af94c21f9e55cbd0ff701002014cfe054d08` (2026-12-19, merge of own-groups). Later regenerations: `26206e63`, `bac8d3ac`. Live `/api/specification` matches that new wording. SvelteKit `version` observed on Foodtracker2: `1797757021881` = **2026-12-20T08:57:01.881Z**.
 
-### 3.2 Behaviour before (`eu.gamebus.core-main`)
+### 3.2 Behaviour before (2026-12-15 snapshot)
 
 Generated OpenAPI (`/embeds/activities` POST) said creates require **actors omitted or exactly self**.
 
@@ -194,8 +194,8 @@ Later upstream commits after `1e597ed1` (tab bar, own groups, OpenAPI regen, per
 
 ## 7. What was not done
 
-- No overwrite of `eu.gamebus.core-main`.
-- No edit of either Core tree.
+- No overwrite of the former `eu.gamebus.core-main` snapshot during the investigation.
+- No edit of the upstream Core clone.
 - No Foodtracker2 export/import.
 - No new campaign YAML in `config/gamebus-v4/baseline/`.
 - No commit.

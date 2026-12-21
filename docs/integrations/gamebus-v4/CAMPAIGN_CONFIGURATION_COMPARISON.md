@@ -3,9 +3,9 @@
 **Documentation role:** Investigation report (comparison).  
 **Recorded:** 2026-12-15 (decisions recorded 2026-12-16; live holding-permission correction verified 2026-12-16; staff forecast-results gap investigated 2026-12-16; tutor embed-actor Core fix verified 2026-12-21).  
 **Scope:** Verify whether the migrated Foodtracker2 campaign configuration preserves prior RAISE-intended behaviour. Investigation only — no export, import, ZIP changes, scoring edits, or application code changes.  
-**Primary package under review (2026-12-15):** upstream Foodtracker **demo** `eu.gamebus.core-main/_DEMOS/gamebus-foodtracker/foodtracker.zip` (`format: core-client-configuration`, `version: 7`, `setup.domains: [foodtracker2.gamebus.eu]`, `client.slug: foodtracker`). That demo is **not** the live Foodtracker2 baseline.  
+**Primary package under review (2026-12-15):** upstream Foodtracker **demo** `foodtracker.zip` from the then-local Core snapshot (`format: core-client-configuration`, `version: 7`, `setup.domains: [foodtracker2.gamebus.eu]`, `client.slug: foodtracker`). That demo is **not** the live Foodtracker2 baseline. The same ZIP is present in `eu.gamebus.core-upstream`.  
 **Recorded baseline (2026-12-16):** local `config/gamebus-v4/baseline/configuration.yaml` (gitignored; not necessarily current live YAML).  
-**Core sources:** preserved snapshot `eu.gamebus.core-main`; later upstream clone `eu.gamebus.core-upstream`.  
+**Core sources:** current reference is `eu.gamebus.core-upstream`. Historical 2026-12-15 comparison used the former `eu.gamebus.core-main` snapshot, which is no longer retained.  
 **RAISE application:** this repository; application code was not changed by this comparison.  
 **Cross-references:** [`README.md`](README.md), [`ARCHITECTURE_REFERENCE.md`](ARCHITECTURE_REFERENCE.md), [`EXPRESSIONS_REFERENCE.md`](EXPRESSIONS_REFERENCE.md), [`CORE_API_REFERENCE.md`](CORE_API_REFERENCE.md), [`CAMPAIGN_CONFIGURATION_WORKFLOW.md`](CAMPAIGN_CONFIGURATION_WORKFLOW.md), [`COMPATIBILITY_AUDIT.md`](COMPATIBILITY_AUDIT.md).
 
@@ -62,8 +62,8 @@ These are **configuration-level** decisions. **No application / SPA changes** ar
 | RAISE `docs/product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md` | Locked SPA property/activity vocabulary | Describes product target; historical live domain was `foodtracker.gamebus.eu` |
 | RAISE contracts / how-tos / `docs/current-state/IMPLEMENTATION_STATUS.md` | Historical admin notes (menus, collections, tutor dual routes) | No historical YAML dump in Git |
 | RAISE `src/…/mapWastePracticeReview.ts` + combined mapper/tests | What the SPA actually posts | App behaviour, not campaign YAML |
-| Previous local Core snapshot `4.1.0` | Import/FEEL/`creditLimit` semantics; pre-tutor-fix embed rules | Snapshot without `.git`; preserved |
-| Latest upstream Core clone | Tutor embed fix `1e597ed1` and later `main` | `eu.gamebus.core-upstream`; not the snapshot |
+| Former local Core snapshot `4.1.0` | Import/FEEL/`creditLimit` semantics; pre-tutor-fix embed rules | Historical 2026-12-15 evidence; snapshot tree no longer retained |
+| Upstream Core clone | Tutor embed fix `1e597ed1` and later `main` | `eu.gamebus.core-upstream`; sole current local reference |
 | Live Foodtracker2 (authenticated API checks 2026-12-16) | Holdings permissions + `/api/groups/activities` as Chef / Staff / Admin | Confirms supervisors holding gap and post-fix; not a full YAML export |
 | Historical Foodtracker YAML | Would confirm previous live field-for-field | **Not in repo** |
 
@@ -475,7 +475,7 @@ The tutor correction above is a **Core source-code** change. The remaining parag
 
 | Topic | Path / URL |
 |-------|------------|
-| Demo package under review (2026-12-15) | `eu.gamebus.core-main/_DEMOS/gamebus-foodtracker/foodtracker.zip` |
+| Demo package under review (2026-12-15) | former snapshot `_DEMOS/gamebus-foodtracker/foodtracker.zip`; same ZIP now in `eu.gamebus.core-upstream` |
 | 2026-12-16 baseline (local, gitignored YAML/ZIP/assets) | `config/gamebus-v4/baseline/` |
 | Latest upstream Core | `C:\Users\20184558\eu.gamebus.core-upstream` |
 | Migration decisions | `…/_DEMOS/gamebus-foodtracker/MIGRATION.md` |
@@ -489,7 +489,7 @@ The tutor correction above is a **Core source-code** change. The remaining parag
 
 ## Appendix B — FEEL probe (reproducible, non-upstream)
 
-Performed under `%TEMP%\gb-feel-eval` with `npm install feelin` — **not** inside `eu.gamebus.core-main`. Summary in §5.
+Performed under `%TEMP%\gb-feel-eval` with `npm install feelin` — **not** inside the Core source tree. Summary in §5.
 
 ## Appendix C — General v4 packaging (context only)
 

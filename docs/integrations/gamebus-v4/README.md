@@ -1,7 +1,7 @@
 # GameBus v4 — RAISE integration index
 
 **Documentation role:** Reference index for GameBus **v4** platform integration.  
-**Status:** EXTERNAL / GAMEBUS CONTRACT — official v4 docs, the preserved local snapshot, the later upstream clone, the Foodtracker demo ZIP, the live Foodtracker2 export, and RAISE application code are separate evidence layers.  
+**Status:** EXTERNAL / GAMEBUS CONTRACT — official v4 docs, the upstream Git clone, the Foodtracker demo ZIP, the 2026-12-16 Foodtracker2 baseline, and RAISE application code are separate evidence layers. The former local snapshot is historical only and is no longer retained.  
 **Investigation branches:** `docs/gamebus-v4-integration` (PR #28, from `main` @ `a870725`) and later comparison work on `docs/gamebus-v4-config-comparison`.  
 **Recorded:** 2026-12-15; source and baseline distinctions updated 2026-12-21.
 
@@ -14,9 +14,9 @@
 | **API base URL** | `https://foodtracker2.gamebus.eu/api` | Independent probe: same-origin `/api/*` (e.g. `/api/me` → 401 JSON; `/api/styles.css`, `/api/manifest.json` served from campaign host) |
 | **Official docs** | https://docs.v4.gamebus.eu/ | Live |
 | **Official Core API** | https://docs.v4.gamebus.eu/core-api | Live |
-| **Previous local Core snapshot** | `C:\Users\20184558\eu.gamebus.core-main` package `4.1.0` | Downloaded snapshot (no `.git`), preserved. Not the latest upstream checkout |
-| **Latest upstream Core (read-only)** | `C:\Users\20184558\eu.gamebus.core-upstream` HEAD `3797ff07310721e2d2510ecf8edd6116ae439825` | Clone of https://github.com/Louar/eu.gamebus.core. Do not modify |
-| **Upstream Foodtracker demo** | `_DEMOS/gamebus-foodtracker/foodtracker.zip` | Reference package only. Byte-identical in the snapshot and current upstream `main` |
+| **Upstream Core (read-only)** | `C:\Users\20184558\eu.gamebus.core-upstream` | Sole local reference. Git clone of https://github.com/Louar/eu.gamebus.core. Update with `git fetch` and `git pull`. Do not modify for RAISE implementation work |
+| **Former local Core snapshot** | `eu.gamebus.core-main` package `4.1.0` | Historical 2026-12-15 evidence only. Snapshot tree is no longer retained |
+| **Upstream Foodtracker demo** | `_DEMOS/gamebus-foodtracker/foodtracker.zip` | Reference package only. Byte-identical in the former snapshot and current upstream `main` |
 | **2026-12-16 Foodtracker2 baseline** | `config/gamebus-v4/baseline/` exported 2026-12-16 | Recorded campaign baseline, preserved locally. YAML/ZIP/assets are gitignored. Not necessarily the current live configuration |
 | **RAISE application** | this repository `src/` and contracts | Application behaviour. Separate from Core source and campaign YAML |
 
@@ -39,8 +39,8 @@ Do **not** assume a separate `api.*.gamebus.eu` host for this tenant. Older Game
 Keep these layers distinct:
 
 1. **Official GameBus v4 documentation** — https://docs.v4.gamebus.eu/
-2. **Previous local Core snapshot** — read-only `eu.gamebus.core-main` (preserved; not the latest checkout)
-3. **Latest upstream v4 source** — read-only `eu.gamebus.core-upstream` (and GitHub Louar/eu.gamebus.core)
+2. **Upstream v4 source** — read-only `eu.gamebus.core-upstream` (Git clone of Louar/eu.gamebus.core)
+3. **Former local Core snapshot** — historical 2026-12-15 evidence only; tree no longer retained
 4. **Upstream Foodtracker demo configuration** — `_DEMOS/gamebus-foodtracker/foodtracker.zip` (reference only)
 5. **2026-12-16 Foodtracker2 baseline** — local `config/gamebus-v4/baseline/` plus later read-only live checks. The export is not automatically current live YAML
 6. **RAISE product contracts and application code** — `docs/contracts/` + `src/` (application behaviour SoT for this repo)
