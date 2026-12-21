@@ -1,14 +1,18 @@
-# Baseline (empty — prerequisite missing)
+# Baseline — 2026-12-16 Foodtracker2 export
 
-Place here an **unmodified** export of the live campaign on https://foodtracker2.gamebus.eu/
+**Status:** Present locally (exported 2026-12-16).  
+**Git:** `README.md` and sanitized `EXPORT_NOTES.md` are tracked. `configuration.yaml`, `client-foodtracker-configuration.zip`, and `assets/` stay local and are gitignored.
 
-Expected layout after export unpack:
+This folder holds the unmodified **2026-12-16** export of https://foodtracker2.gamebus.eu/. It is the recorded baseline for later diffs. It is **not** automatically the current live campaign configuration. Re-export before treating it as today’s live YAML.
 
 ```
 baseline/
-  configuration.yaml
-  assets/
-  EXPORT_NOTES.md   # optional: export date, client id, exporter (no secrets)
+  configuration.yaml                         # local only, gitignored
+  assets/                                    # local only, gitignored
+  client-foodtracker-configuration.zip       # local only, gitignored
+  EXPORT_NOTES.md                            # tracked, sanitized
+  README.md                                  # tracked
 ```
 
-Do not copy `_DEMOS/gamebus-foodtracker` or the showcase package into this folder as a substitute.
+Do not substitute upstream `_DEMOS/gamebus-foodtracker` or showcase ZIPs for this folder.
+See `EXPORT_NOTES.md` for provenance.

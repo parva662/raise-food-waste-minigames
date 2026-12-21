@@ -38,3 +38,11 @@ coverage/
 playwright-report/
 test-results/
 e2e/.auth/
+
+# 2026-12-16 Foodtracker2 baseline export — local only; do not commit to the public repository
+config/gamebus-v4/baseline/configuration.yaml
+config/gamebus-v4/baseline/client-foodtracker-configuration.zip
+config/gamebus-v4/baseline/assets/
+
+# Local preservation copies of investigation work
+tmp/preservation-2026-12-21-pre-branch/
