@@ -38,3 +38,9 @@ coverage/
 playwright-report/
 test-results/
 e2e/.auth/
+
+# Local SmartKitchen probe artifacts (operational measurements; do not commit)
+tmp/smartkitchen-api-probe/
+
+# Local preservation copies of investigation work
+tmp/preservation-2026-12-21-pre-branch/
