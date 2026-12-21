@@ -37,7 +37,7 @@ Do **not** create empty tutorial or how-to folders just to fill the map. Paths s
 | Future PoweResta menu API | [`integrations/POWERESTA_PUBLIC_API_REFERENCE.md`](integrations/POWERESTA_PUBLIC_API_REFERENCE.md) (+ source capture) | [`integrations/POWERESTA_MENU_INTEGRATION.md`](integrations/POWERESTA_MENU_INTEGRATION.md); live access currently disabled |
 | GameBus activity / property slugs & TASK | [`contracts/`](contracts/) + [`product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md`](product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md) | Product MD |
 | Routes (SPA hash registry) | **Canonical application source:** [`../src/app/routes.ts`](../src/app/routes.ts) (`APP_ROUTES` / hash constants). Human catalogue: [`../README.md`](../README.md) product table + [`architecture/README.md`](architecture/README.md). **GameBus left-menu / embed route contracts** (stable hashes for Custom Embed URLs): product-specific files under [`contracts/`](contracts/) — Kitchen Skills: [`contracts/KITCHEN_SKILLS_CHALLENGE_ROUTES.md`](contracts/KITCHEN_SKILLS_CHALLENGE_ROUTES.md) (does **not** own lunch / forecast / closeout / results hashes). | Product MD |
-| Official iframe protocol | **External** GameBus docs via [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) | RAISE conventions section in that file only |
+| Official iframe protocol | **External** GameBus **v4** docs via [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) + [`integrations/gamebus-v4/`](integrations/gamebus-v4/) | RAISE conventions in `GAMEBUS.md`; Next docs are historical |
 | Architecture / dependency rules | [`architecture/`](architecture/) | README snippets |
 | What code does on `main` | **Source** + [`current-state/IMPLEMENTATION_STATUS.md`](current-state/IMPLEMENTATION_STATUS.md) | Roadmap |
 | Engineering / agent process | [`../PROJECT_RULES.md`](../PROJECT_RULES.md) + [`.cursor/rules/`](../.cursor/rules/) | — |
@@ -67,12 +67,14 @@ Always separate **intended product behaviour**, **current implementation**, and 
 
 ### Operators (GameBus admin / setup)
 
-1. [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) — official GameBus doc index  
-2. [`contracts/KITCHEN_FORECAST_ADMIN_SETUP.md`](contracts/KITCHEN_FORECAST_ADMIN_SETUP.md) — forecast admin checklist  
-3. [`how-to/verify-input-collections.md`](how-to/verify-input-collections.md) — verify embed Input Collections  
-4. [`how-to/configure-chef-management-dashboard-access.md`](how-to/configure-chef-management-dashboard-access.md) — Chef/admin `/admindashboard` menu + collections  
-5. [`how-to/configure-student-food-journey-access.md`](how-to/configure-student-food-journey-access.md) — Student My Food Journey Custom Page + menu  
-6. [`product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md`](product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md) — Kitchen Skills locked slugs  
+1. [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) — official GameBus doc index (v4 primary; Next historical)  
+2. [`integrations/gamebus-v4/`](integrations/gamebus-v4/) — v4 architecture, FEEL, API, campaign ZIP workflow, compatibility audit  
+3. [`../config/gamebus-v4/README.md`](../config/gamebus-v4/README.md) — campaign configuration management (Foodtracker2)  
+4. [`contracts/KITCHEN_FORECAST_ADMIN_SETUP.md`](contracts/KITCHEN_FORECAST_ADMIN_SETUP.md) — forecast admin checklist  
+5. [`how-to/verify-input-collections.md`](how-to/verify-input-collections.md) — verify embed Input Collections  
+6. [`how-to/configure-chef-management-dashboard-access.md`](how-to/configure-chef-management-dashboard-access.md) — Chef/admin `/admindashboard` menu + collections  
+7. [`how-to/configure-student-food-journey-access.md`](how-to/configure-student-food-journey-access.md) — Student My Food Journey Custom Page + menu  
+8. [`product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md`](product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md) — Kitchen Skills locked slugs  
 
 ### AI agents (Cursor and similar)
 
@@ -124,7 +126,8 @@ Correct facts for lookup: schemas, slugs, hashes, coverage, UI tokens, external 
 
 | Path | Notes |
 |------|--------|
-| [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) | **Single in-repo index** to official GameBus docs; separates official contract, RAISE conventions, and empirically verified live behaviour |
+| [`contracts/GAMEBUS.md`](contracts/GAMEBUS.md) | **Single in-repo index** to official GameBus docs (v4 primary); separates official contract, RAISE conventions, and empirically verified live behaviour |
+| [`integrations/gamebus-v4/`](integrations/gamebus-v4/) | GameBus **v4** focused references (architecture, FEEL, Core API, campaign config, compatibility audit) — active env `foodtracker2.gamebus.eu` |
 | [`contracts/KITCHEN_SKILLS_CHALLENGE_TASK.md`](contracts/KITCHEN_SKILLS_CHALLENGE_TASK.md) | One student TASK; student `SILENT_ACTIVITY` + `EXIT`; trainer review `SILENT_ACTIVITY` + `actors` |
 | [`contracts/KITCHEN_SKILLS_CHALLENGE_ROUTES.md`](contracts/KITCHEN_SKILLS_CHALLENGE_ROUTES.md) | Kitchen Skills GameBus left-menu hashes `#/kitchen-day*` (not the whole SPA registry — see SoT Routes row) |
 | [`product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md`](product/kitchen-skills-challenge/GAMEBUS_SLUG_CONTRACT.md) | Locked Kitchen Skills activity / property slugs |
@@ -133,7 +136,7 @@ Correct facts for lookup: schemas, slugs, hashes, coverage, UI tokens, external 
 | [`contracts/KITCHEN_FORECAST_GAMEBUS.md`](contracts/KITCHEN_FORECAST_GAMEBUS.md) | `chefForecast` |
 | [`contracts/SERVICE_CLOSEOUT_GAMEBUS.md`](contracts/SERVICE_CLOSEOUT_GAMEBUS.md) | `wasteMeasurement` |
 | [`product/UI_STANDARD.md`](product/UI_STANDARD.md) | Shared visual language, density, form, layout rules |
-| [`integrations/`](integrations/) | External provider contracts (PoweResta API docs registered for future menu integration; access currently disabled) |
+| [`integrations/`](integrations/) | External provider contracts (PoweResta; access currently disabled) plus GameBus **v4** under [`integrations/gamebus-v4/`](integrations/gamebus-v4/) |
 | [`../features/`](../features/) | Approved Gherkin acceptance specs |
 | [`testing/`](testing/) | Vitest ↔ Gherkin coverage maps |
 | [`../.github/workflows/test.yml`](../.github/workflows/test.yml) | CI test policy |
@@ -163,6 +166,7 @@ Understanding-oriented context: why the product and architecture look this way.
 | [`product/KITCHEN_RESULTS.md`](product/KITCHEN_RESULTS.md) | Staff + management results |
 | [`product/WASTE_CHALLENGES.md`](product/WASTE_CHALLENGES.md) | Practical kitchen family overview |
 | [`product/RAISE_BARLAUREA_MASTER_PLAN.md`](product/RAISE_BARLAUREA_MASTER_PLAN.md) | Study / system **explanation only** — not product SoT |
+| [`integrations/gamebus-v4/`](integrations/gamebus-v4/) | GameBus v4 platform integration for RAISE (Foodtracker2) |
 | [`integrations/POWERESTA_MENU_INTEGRATION.md`](integrations/POWERESTA_MENU_INTEGRATION.md) | Sample Excel menus vs future PoweResta menu source |
 | [`testing/README.md`](testing/README.md) | Testing strategy notes |
 

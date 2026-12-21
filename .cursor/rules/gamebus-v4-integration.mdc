@@ -1,0 +1,52 @@
+---
+description: GameBus v4 workspace ownership, verification, campaign config, and safety for RAISE Food Waste
+alwaysApply: true
+---
+
+# GameBus v4 integration (RAISE)
+
+## Workspace ownership
+
+- **RAISE app repo only:** `gamebus-lunch-dnd-v2` — all project docs, config, and tooling belong here.
+- **Upstream Core:** `C:\Users\20184558\eu.gamebus.core-upstream` is the sole local GameBus Core reference. It is a Git clone of `https://github.com/Louar/eu.gamebus.core`. Keep it **READ-ONLY** for RAISE implementation work. Never modify, generate, install, or commit there as part of RAISE tasks.
+- Update that clone only with `git fetch` and `git pull`. Do not keep a second Core source tree.
+- Do not create project files under `C:\Users\20184558` outside these two workspace roots.
+- Do not initialize new Git repos, relocate trees, merge the two repos, or copy upstream source into RAISE.
+
+## Active environment (v4)
+
+- **Active campaign:** `https://foodtracker2.gamebus.eu/`
+- **Historical campaign:** `https://foodtracker.gamebus.eu/` — do not use for new verification.
+- **API base (verified same-origin):** `https://foodtracker2.gamebus.eu/api`
+- **Official docs:** https://docs.v4.gamebus.eu/ and https://docs.v4.gamebus.eu/core-api
+- Prefer v4 docs + upstream source over https://docs.next.gamebus.eu/ (historical relative to v4).
+
+## Mandatory verification
+
+Before changing GameBus-facing behaviour or campaign config:
+
+1. Distinguish: historical GameBus, Next docs, **official v4 docs**, **upstream v4 source**, **RAISE code**, **live Foodtracker2 behaviour**.
+2. Never assume backward compatibility with Next or older APIs.
+3. Prefer upstream source (`eu.gamebus.core-upstream`, package 4.x) when docs and implementation disagree; record the discrepancy.
+4. Do not treat the Dec 2026 Next expressions handoff (`avg` / `isNumeric` / ZEN ternary) as valid v4 FEEL.
+
+## Campaign configuration
+
+- Authoritative baseline must be an **export of the live Foodtracker2 campaign** under `config/gamebus-v4/baseline/`.
+- Upstream showcase / Foodtracker **demo** ZIPs are reference only — never substitute for baseline.
+- If baseline is missing, document the gap; **do not invent** a replacement.
+- Validate YAML/ZIP against Core rules (`configuration.yaml` + `assets/` only; format `core-client-configuration` v7).
+- Local validation ≠ production-ready. **No production uploads** without explicit approval.
+
+## Protection of existing games
+
+- Do not change game business logic, activity/property slugs, or scoring rules unless a dedicated approved task says so.
+- Do not mix old and new API contracts or invent protocol fields.
+- Keep PowerResta / SmartKitchen contracts separate from GameBus platform configuration.
+- Do not expose credentials, tokens, or secrets.
+
+## Documentation map
+
+Primary index: `docs/integrations/gamebus-v4/README.md`.  
+Iframe/protocol index: `docs/contracts/GAMEBUS.md`.  
+Config workflow: `config/gamebus-v4/README.md`.

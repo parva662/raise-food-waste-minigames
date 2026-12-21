@@ -4,7 +4,8 @@
 
 | Contract | Path |
 |----------|------|
-| GameBus official docs index | [`GAMEBUS.md`](GAMEBUS.md) |
+| GameBus official docs index (v4 primary) | [`GAMEBUS.md`](GAMEBUS.md) |
+| GameBus v4 focused references | [`../integrations/gamebus-v4/`](../integrations/gamebus-v4/) |
 | Student Lunch (`studentLunchCheckin`) | [`STUDENT_LUNCH_GAMEBUS.md`](STUDENT_LUNCH_GAMEBUS.md) |
 | Kitchen Forecast (`chefForecast`) | [`KITCHEN_FORECAST_GAMEBUS.md`](KITCHEN_FORECAST_GAMEBUS.md) |
 | Service Closeout (`wasteMeasurement`) | [`SERVICE_CLOSEOUT_GAMEBUS.md`](SERVICE_CLOSEOUT_GAMEBUS.md) |
