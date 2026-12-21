@@ -16,7 +16,7 @@
 - Active campaign: `https://foodtracker2.gamebus.eu/` (historical: `foodtracker.gamebus.eu`).
 - API base: `https://foodtracker2.gamebus.eu/api`.
 - Keep separate from PoweResta offline/menu work.
-- Campaign baseline export under `config/gamebus-v4/baseline/` is a **missing prerequisite** until an admin export is added.
+- The 2026-12-16 Foodtracker2 baseline is preserved locally under `config/gamebus-v4/baseline/`. YAML, ZIP, and assets are gitignored. That export is not necessarily the current live configuration. Demo ZIPs remain reference only.
 
 ## Status — Historical GameBus Next expressions handoff
 

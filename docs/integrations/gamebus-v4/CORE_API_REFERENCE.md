@@ -83,7 +83,9 @@ Payload shapes for `template` / `properties` are intentionally similar; **transp
 
 ### On-behalf-of (`actors`)
 
-v4 `activityInputSchema` includes `actors`. RAISE Kitchen Skills trainer convention (`SILENT_ACTIVITY` + `actors: [studentId]`) is therefore **schema-aligned** with Core, not an invented HTTP field — still confirm live Foodtracker2 provider permissions and holdings (**Requires live verification**).
+v4 `activityInputSchema` includes `actors`. RAISE Kitchen Skills trainer convention (`SILENT_ACTIVITY` + `actors: [studentId]`) is therefore **schema-aligned** with Core, not an invented HTTP field.
+
+**Live Foodtracker2 (2026-12-21):** embed writes with `X-Embed-Capability` may name another actor only on a verified **task** launch, and only when the caller currently has trainer access to that participant. Non-task embeds remain self-only. Detail: [`KITCHEN_SKILLS_TUTOR_CORE_FIX_2026-12-21.md`](KITCHEN_SKILLS_TUTOR_CORE_FIX_2026-12-21.md).
 
 ## Configuration IO
 
@@ -96,11 +98,13 @@ See [`CAMPAIGN_CONFIGURATION_WORKFLOW.md`](CAMPAIGN_CONFIGURATION_WORKFLOW.md).
 
 ## External systems → GameBus activities (design only)
 
-PowerResta / SmartKitchen responses could later map into Core activities by:
+PoweResta or SmartKitchen responses are **not** current GameBus activity sources. Any later mapping would be a new approved design. SmartKitchen daily Bar Laurea totals must not be written as Service Closeout `wasteMeasurement`, Kitchen Forecast, Chef Results, or participant Kitchen Skills activities. A dedicated activity template and a non-participant actor remain architectural candidates only.
 
-1. Mapping provider fields → activity/property **slugs** already configured on Foodtracker2.  
-2. Submitting via **Sync/provider** or authenticated `POST /users/{userId}/activities` with correct `providers` and schemas.  
-3. Never mixing Next-era payload shapes or unverified property names.
+If a later approved connector is designed, it must:
+
+1. Use newly approved activity/property **slugs**, not reuse closeout, forecast, or Kitchen Skills slugs for SmartKitchen totals.  
+2. Submit via **Sync/provider** or authenticated `POST /users/{userId}/activities` with correct `providers` and schemas.  
+3. Never mix Next-era payload shapes or unverified property names.
 
 **Out of scope for this phase:** no connector implementation.
 
