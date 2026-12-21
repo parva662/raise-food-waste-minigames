@@ -8,7 +8,8 @@ alwaysApply: true
 ## Workspace ownership
 
 - **RAISE app repo only:** `gamebus-lunch-dnd-v2` — all project docs, config, and tooling belong here.
-- **Upstream Core:** `eu.gamebus.core-main` is **READ-ONLY** technical reference. Never modify, generate, install, or commit there.
+- **Upstream Core:** `C:\Users\20184558\eu.gamebus.core-upstream` is the sole local GameBus Core reference. It is a Git clone of `https://github.com/Louar/eu.gamebus.core`. Keep it **READ-ONLY** for RAISE implementation work. Never modify, generate, install, or commit there as part of RAISE tasks.
+- Update that clone only with `git fetch` and `git pull`. Do not keep a second Core source tree.
 - Do not create project files under `C:\Users\20184558` outside these two workspace roots.
 - Do not initialize new Git repos, relocate trees, merge the two repos, or copy upstream source into RAISE.
 
@@ -26,7 +27,7 @@ Before changing GameBus-facing behaviour or campaign config:
 
 1. Distinguish: historical GameBus, Next docs, **official v4 docs**, **upstream v4 source**, **RAISE code**, **live Foodtracker2 behaviour**.
 2. Never assume backward compatibility with Next or older APIs.
-3. Prefer upstream source (`eu.gamebus.core-main`, package 4.x) when docs and implementation disagree; record the discrepancy.
+3. Prefer upstream source (`eu.gamebus.core-upstream`, package 4.x) when docs and implementation disagree; record the discrepancy.
 4. Do not treat the Dec 2026 Next expressions handoff (`avg` / `isNumeric` / ZEN ternary) as valid v4 FEEL.
 
 ## Campaign configuration

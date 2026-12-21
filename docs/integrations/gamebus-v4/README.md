@@ -1,7 +1,8 @@
 # GameBus v4 — RAISE integration index
 
 **Documentation role:** Reference index for GameBus **v4** platform integration.  
-**Status:** EXTERNAL / GAMEBUS CONTRACT — verified against official v4 docs and local upstream source snapshot; live campaign behaviour still requires separate verification on the active domain.  
+**Status:** EXTERNAL / GAMEBUS CONTRACT — verified against official v4 docs and the local upstream Git clone; live campaign behaviour still requires separate verification on the active domain.  
+**Historical note:** 2026-12-15 inspection used the former `eu.gamebus.core-main` snapshot. That snapshot is no longer retained.  
 **Investigation branch:** `docs/gamebus-v4-integration` (from `main` @ `a870725`).  
 **Recorded:** 2026-12-15.
 
@@ -14,7 +15,7 @@
 | **API base URL** | `https://foodtracker2.gamebus.eu/api` | Independent probe: same-origin `/api/*` (e.g. `/api/me` → 401 JSON; `/api/styles.css`, `/api/manifest.json` served from campaign host) |
 | **Official docs** | https://docs.v4.gamebus.eu/ | Live |
 | **Official Core API** | https://docs.v4.gamebus.eu/core-api | Live |
-| **Upstream source (read-only)** | Local `eu.gamebus.core-main` package `version: 4.1.0` | Downloaded snapshot (no `.git`); GitHub https://github.com/Louar/eu.gamebus.core |
+| **Upstream source (read-only)** | `C:\Users\20184558\eu.gamebus.core-upstream` | Git clone of https://github.com/Louar/eu.gamebus.core. Update with `git fetch` and `git pull`. Do not modify for RAISE implementation work |
 
 Do **not** assume a separate `api.*.gamebus.eu` host for this tenant. Older GameBus API guides (`api.gamebus.eu/v2`, `devdocs.gamebus.eu`) are **historical** and not authoritative for v4.
 
@@ -33,7 +34,7 @@ Do **not** assume a separate `api.*.gamebus.eu` host for this tenant. Older Game
 Keep these layers distinct:
 
 1. **Official GameBus v4 documentation** — https://docs.v4.gamebus.eu/
-2. **Upstream v4 source** — local read-only `eu.gamebus.core-main` (and GitHub Louar/eu.gamebus.core)
+2. **Upstream v4 source** — local read-only `eu.gamebus.core-upstream` (Git clone of Louar/eu.gamebus.core)
 3. **RAISE product contracts** — `docs/contracts/` + product slug contracts (application behaviour SoT for this repo)
 4. **Historical GameBus Next docs / handoffs** — https://docs.next.gamebus.eu/ and branch `docs/gamebus-expressions-core-api-reference` (`GAMEBUS_EXPRESSIONS_AND_CORE_API_REFERENCE.md`) — **not** automatically valid for v4
 5. **Verified live behaviour** — only what was re-checked on **foodtracker2.gamebus.eu**
