@@ -61,22 +61,23 @@ Upstream import (`1-client-user-module.server.functions.ts`):
 ```
 config/gamebus-v4/
   README.md          ← operator instructions
-  baseline/          ← unmodified export of live Foodtracker2 (authoritative)
+  baseline/          ← unmodified 2026-12-16 Foodtracker2 export (recorded baseline; YAML/ZIP/assets local only)
   working/           ← editable YAML + assets
   releases/          ← validated candidate ZIPs (not production-ready by local validation alone)
 ```
 
 No prior `config/` tree existed in RAISE; this layout does not duplicate an existing workflow.
 
-### Missing prerequisite
+### Baseline status
 
-**Live campaign export from Foodtracker2 is not in the repository.** Until an administrator places an unmodified export under `baseline/`, do not invent a replacement baseline from demos.
+The **2026-12-16** Foodtracker2 export is preserved locally under `baseline/`. Do not invent a replacement baseline from demos. That export is the recorded baseline, not necessarily the current live configuration.
 
 ### Git tracking
 
 | Path | Track? |
 |------|--------|
-| `baseline/**` YAML (sanitized) + asset inventory notes | Yes, when available — **exclude secrets** |
+| `baseline/README.md`, `baseline/EXPORT_NOTES.md` | Yes — sanitized provenance only |
+| `baseline/configuration.yaml`, `baseline/assets/`, `baseline/*.zip` | **No** — local only; gitignored |
 | `working/**` | Yes |
 | `releases/*.zip` | Optional candidates may be Gitignored (large/binary); keep checksums/notes in Git |
 | Login codes, API key secrets, personal data | **Never** |

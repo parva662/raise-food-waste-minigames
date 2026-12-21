@@ -13,15 +13,17 @@ Full workflow: [`docs/integrations/gamebus-v4/CAMPAIGN_CONFIGURATION_WORKFLOW.md
 
 | Path | Purpose |
 |------|---------|
-| `baseline/` | **Unmodified** export of the live Foodtracker2 campaign. Authoritative starting point. |
+| `baseline/` | **Unmodified 2026-12-16** Foodtracker2 export. Authoritative recorded baseline; not necessarily the current live configuration. YAML, ZIP, and assets stay local and gitignored. |
 | `working/` | Editable YAML + assets derived from baseline. |
 | `releases/` | Validated **candidate** ZIP packages for review. Not production-ready by local validation alone. |
 
-## Missing prerequisite
+## Baseline status
 
-**No live export is checked in yet.** Do not invent a baseline from upstream demos (`eu.gamebus.core` `_DEMOS/…`). An administrator must export from Foodtracker2 (`GET /api/clients/{clientId}/io`) and place the unmodified contents under `baseline/`.
+The **2026-12-16** Foodtracker2 export is preserved locally under `baseline/`: `configuration.yaml` + `assets/` + original ZIP. Those three artifacts are gitignored and must not be committed to the public repository. Tracked provenance: `baseline/README.md` and `baseline/EXPORT_NOTES.md`.
 
-Until then: keep `baseline/` empty of fabricated config; demos remain external reference only.
+This baseline is the 2026-12-16 export. It is not necessarily the current live configuration. Re-export before using it as today’s live YAML.
+
+Do not invent a replacement from upstream demos (`eu.gamebus.core` `_DEMOS/…`). Demos remain external reference only.
 
 ## Rules
 
