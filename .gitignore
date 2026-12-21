@@ -44,5 +44,8 @@ config/gamebus-v4/baseline/configuration.yaml
 config/gamebus-v4/baseline/client-foodtracker-configuration.zip
 config/gamebus-v4/baseline/assets/
 
+# Local SmartKitchen probe artifacts (operational measurements; do not commit)
+tmp/smartkitchen-api-probe/
+
 # Local preservation copies of investigation work
 tmp/preservation-2026-12-21-pre-branch/
