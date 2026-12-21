@@ -2,7 +2,8 @@
 
 **Documentation role:** Reference — audit only; **no functional fixes** in this phase.  
 **RAISE code basis:** `main` @ `a870725` (branch `docs/gamebus-v4-integration`).  
-**Upstream:** `eu.gamebus.core-main` `4.1.0` + https://docs.v4.gamebus.eu/  
+**Upstream reference:** `C:\Users\20184558\eu.gamebus.core-upstream` + https://docs.v4.gamebus.eu/  
+**Historical note:** 2026-12-15 audit evidence was taken from the then-local `eu.gamebus.core-main` `4.1.0` snapshot. That snapshot is no longer retained.  
 **Active environment:** `https://foodtracker2.gamebus.eu/`  
 **Historical environment:** `https://foodtracker.gamebus.eu/`  
 **Recorded:** 2026-12-15.

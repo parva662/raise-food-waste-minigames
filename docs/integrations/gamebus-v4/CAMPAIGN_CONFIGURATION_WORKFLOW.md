@@ -35,7 +35,7 @@ Client metadata, media, providers, API keys (secrets regenerated), activity/prop
 
 ### Demo Foodtracker package (reference only)
 
-Inspected from OS temp extract of `_DEMOS/gamebus-foodtracker/foodtracker.zip` (upstream file not modified):
+Inspected from an OS temp extract of `eu.gamebus.core-upstream/_DEMOS/gamebus-foodtracker/foodtracker.zip` (upstream file not modified):
 
 - `setup.domains: [foodtracker2.gamebus.eu]`  
 - Activity slugs including `studentLunchCheckin`, Kitchen Skills scores, embeds to `https://parva662.github.io/raise-food-waste-minigames/#/…`  

@@ -15,7 +15,7 @@ This SPA is loaded as a GameBus iframe. Read the official **v4** pages before ch
 Keep these layers distinct when reading or editing this file:
 
 1. **Official GameBus v4 contract** — what [docs.v4.gamebus.eu](https://docs.v4.gamebus.eu) documents.
-2. **Upstream v4 source** — read-only `eu.gamebus.core-main` / [Louar/eu.gamebus.core](https://github.com/Louar/eu.gamebus.core).
+2. **Upstream v4 source** — read-only Git clone `C:\Users\20184558\eu.gamebus.core-upstream` / [Louar/eu.gamebus.core](https://github.com/Louar/eu.gamebus.core). Update with `git fetch` and `git pull` only.
 3. **RAISE conventions** — this repo’s agreed usage that is not claimed as official sample-JSON fields.
 4. **Empirically verified live behaviour** — observed on **foodtracker2**; older notes naming `foodtracker.gamebus.eu` are historical until re-verified.
 5. **Historical Next docs** — [docs.next.gamebus.eu](https://docs.next.gamebus.eu) — not automatically valid for v4.
